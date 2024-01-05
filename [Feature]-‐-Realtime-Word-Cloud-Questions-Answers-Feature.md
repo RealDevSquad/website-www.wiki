@@ -3,7 +3,7 @@
 ## Backend
 ### Limitations
 
-- clients array in questions/answers API is limited to single instance of the server for multiple instance we have to use some solution to make it work for multiple instances.
+- clients array in questions/answers API is limited to single instance of the server, for multiple instance we have to use some other solution to make it work for multiple instances.
 ```js
 let clients: Client[] = [];
 ```
